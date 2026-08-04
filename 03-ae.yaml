@@ -1,0 +1,17 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+ name: roboshop
+ region : us-east-1
+
+accessConfig:
+  authenticationMode: API_AND_CONFIG_MAP
+  accessEntries:
+    - principalARN: arn:aws:iam::804231018144:user/Swarna
+      type: STANDARD
+      kubernetesGroups:
+        - devops-trainees
+    - principalARN: arn:aws:iam::804231018144:user/Nani
+      type: STANDARD
+      kubernetesGroups:
+        - devops-trainees
