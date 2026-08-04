@@ -15,3 +15,7 @@ accessConfig:
       type: STANDARD
       kubernetesGroups:
         - devops-trainees
+    - principalARN: arn:aws:iam::804231018144:user/sumanthkumarreddy
+      type: STANDARD
+      kubernetesGroups:
+        - devops-tls
