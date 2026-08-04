@@ -1,0 +1,13 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: devops-trainees
+  namespace: roboshop
+subjects:
+- kind: Group 
+  name: devops-trainees
+  apiGroup: rbac.authorization.k8s.io
+roleRef: 
+  kind: Role
+  name: devops-trainees
+  apiGroup: rbac.authorization.k8s.io
